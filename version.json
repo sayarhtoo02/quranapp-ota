@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.3.0",
-    "sha256":  "6a98417751218b39a1801fd15d3c80a640ccbea93a0050e9b28aacce8060dae8",
-    "versionCode":  3,
-    "sizeBytes":  35869932,
-    "changelogMy":  "IndoPak QPC Nastaleeq ဖောင့်/Lam-Alif/Ayah နံပါတ်ပြင်ဆင်မှု၊ Tarteel AI ပုံစံ UI/UX၊ တစ်မျက်နှာလုံး Live Highlight နှင့် Hifz ဖုံး/ဖွင့်စနစ်၊ English/Arabic ရောမပြတော့ခြင်းနှင့် In-App OTA Update စနစ် ထည့်သွင်းပြီးပါပြီ။",
-    "apkUrl":  "https://github.com/sayarhtoo02/quranapp-ota/releases/download/v0.3.0/QuranApp-v0.3.0-arm64.apk"
+    "versionName":  "0.4.0",
+    "sha256":  "a09b4bd3bfe65a68fc644a09bfb458cbb4f815f947e09640544c6ad4214480a6",
+    "versionCode":  4,
+    "sizeBytes":  35870128,
+    "changelogMy":  "Stop ခလုတ် မရပ်/Crash ပြဿနာ အပြီးသတ်ပြင်ဆင်မှု (Prefix/Suffix CTC + Background Isolate)၊ 4.0.0 စကားလုံးအမှား အနီ highlight နှင့် Validated မဒ်စစ်ဆေးချက်၊ အမှား Navigator (\u003c 1/3 \u003e)၊ အာယသ်/စာမျက်နှာ Mode၊ Screen Always On၊ Haptic တုန်ခါမှု နှင့် စာမျက်နှာဆက်တိုက် Qari အသံဖွင့်စနစ် ပါဝင်လာပါပြီ။",
+    "apkUrl":  "https://github.com/sayarhtoo02/quranapp-ota/releases/download/v0.4.0/QuranApp-v0.4.0-arm64.apk"
 }
