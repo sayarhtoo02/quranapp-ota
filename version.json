@@ -1,8 +1,8 @@
 {
-    "versionName":  "0.5.0",
-    "sha256":  "4fc61be25085c9d249a878ca47f4074c69d0b7af30a0c6c4ce5d309b6a2f859e",
-    "versionCode":  5,
-    "sizeBytes":  35870284,
-    "changelogMy":  "Hands-Free Near-Live အာယသ်ဆက်တိုက်စစ်ဆေးစနစ် (အမှားတွေ့ပါက ချက်ချင်းတုန်ခါ+အနီပြ)၊ ပြန်ကျော့ဖတ်ခြင်း (Repetition) ကို နားလည်၍ အမှားမသတ်မှတ်ခြင်း၊ သအောင်ဝုဇ်/ဘိစ်မိလ္လာဟ် အလိုအလျောက်ကျော်ပေးခြင်း၊ စကားပြောနေလျှင် သတိပေးပြီး Mic ရပ်ပေးသော Talking Guard၊ Balanced preset false-flag bug ပြင်ဆင်မှု နှင့် Stop 350ms audio flush ပါဝင်လာပါပြီ။",
-    "apkUrl":  "https://github.com/sayarhtoo02/quranapp-ota/releases/download/v0.5.0/QuranApp-v0.5.0-arm64.apk"
+    "versionName":  "0.6.0",
+    "sha256":  "9cd1d6bfdaf36500771c5fd37e3cad6b81963f99248416c319144df6e622249a",
+    "versionCode":  6,
+    "sizeBytes":  35936588,
+    "changelogMy":  "1) သင်ပေးသင်ယူ (Teacher-Student / Muallim) Mode အသစ်: ဆရာက တိုင်ပေး → တပည့်ကဖတ် → မှားလျှင် အနီပြပြီး ၃ လုံးနှင့်အောက်ဆို မှားသောစာလုံးများကိုသာ Tarteel QUL စကားလုံးချင်းအသံဖြင့် ရွှေရောင် highlight ပြ၍ ဆရာက ပြန်ဖတ်ပြမည်၊ ၃ လုံးအထက်မှားလျှင် တစ်အာယသ်လုံး ပြန်ဖတ်ပြမည်။ 2) အာယသ်ပြန်ဖတ်၍ အမှားမရှိလျှင် နောက်အာယသ်/နောက်စာမျက်နှာသို့ တိကျစွာ အလိုအလျောက်ကူးပေးနိုင်ရန် ပြင်ဆင်ပြီး။ 3) အမှားအသေးစိတ်ကတ်တွင် မှားသောစကားလုံးတစ်လုံးချင်းစီ အသံနားထောင်နိုင်သည့် ခလုတ်ထည့်သွင်းပြီး။",
+    "apkUrl":  "https://github.com/sayarhtoo02/quranapp-ota/releases/download/v0.6.0/QuranApp-v0.6.0-arm64.apk"
 }
